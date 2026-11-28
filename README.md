@@ -19,15 +19,75 @@
 
 <img src="assets/h-sobre-mi.svg" width="100%" alt="Sobre mí" />
 
-<img align="right" src="assets/logo.svg" width="190" alt="Logo de Gabriel Silva Avila" />
+<img align="right" src="assets/logo.svg" width="170" alt="Logo de Gabriel Silva Avila" />
 
-- Full Stack Developer en [Quarto Galería](https://quartogaleria.com.mx/)
-- PostgreSQL con Supabase: políticas RLS, funciones SQL, Realtime y Edge Functions
-- Pruebas unitarias, end-to-end y de base de datos antes de cada entrega
-- Integración de LLMs (Gemini, Ollama) y evaluación de código generado por IA
-- Ingeniería en Sistemas Computacionales — TecNM campus Culiacán
+Desarrollador Full Stack en Culiacán, Sinaloa (México). Desarrollo aplicaciones web y móviles, sistemas internos para empresas, herramientas para desarrolladores e integraciones con IA, con **TypeScript**, **React** y **PostgreSQL**. Actualmente en [Quarto Galería](https://quartogaleria.com.mx/).
+
+**Portafolio y casos:** [gabriel-avila.com](https://www.gabriel-avila.com/) · **Proyectos:** [gabriel-avila.com/portafolio](https://www.gabriel-avila.com/portafolio) · **LinkedIn:** [gabriel-silva-avila](https://www.linkedin.com/in/gabriel-silva-avila-53b60b270/)
 
 <br clear="right" />
+<br />
+
+<img src="assets/h-proyectos.svg" width="100%" alt="Proyectos" />
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/GabrielAv0301/DBPredictor"><img src="assets/card-queryguard.svg" width="100%" alt="QueryGuard: extensión de VS Code que muestra cuántas filas afectará un DELETE o UPDATE antes de ejecutarlo" /></a>
+      <br />
+      <a href="https://marketplace.visualstudio.com/items?itemName=queryguard.db-predictor">Marketplace</a> · <a href="https://github.com/GabrielAv0301/DBPredictor">Repositorio</a> · <a href="https://www.gabriel-avila.com/proyectos/queryguard">Caso</a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/GabrielAv0301/CLI-Architect-Extractor"><img src="assets/card-architect.svg" width="100%" alt="Architect-Extractor: CLI que documenta reglas de negocio con búsqueda semántica local e IA" /></a>
+      <br />
+      <a href="https://www.npmjs.com/package/cli-architect-extractor">npm</a> · <a href="https://github.com/GabrielAv0301/CLI-Architect-Extractor">Repositorio</a> · <a href="https://www.gabriel-avila.com/proyectos/architect-extractor">Caso</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://www.gabriel-avila.com/proyectos/culiacan-seguro"><img src="assets/card-culiacan-seguro.svg" width="100%" alt="Culiacán Seguro: app de seguridad comunitaria con mapa en tiempo real" /></a>
+      <br />
+      <a href="https://safeapp-cln.pages.dev">Demo</a> · <a href="https://www.gabriel-avila.com/proyectos/culiacan-seguro">Caso</a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://www.gabriel-avila.com/proyectos/confirma"><img src="assets/card-confirma.svg" width="100%" alt="Confirma: invitaciones y confirmaciones por WhatsApp" /></a>
+      <br />
+      <a href="https://www.gabriel-avila.com/proyectos/confirma">Caso</a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <a href="https://www.gabriel-avila.com/proyectos/orpy"><img src="assets/card-orpy.svg" width="50%" alt="ORPY: ERP para agencias con proyectos por fases, clientes y cobros" /></a>
+      <br />
+      <a href="https://www.gabriel-avila.com/proyectos/orpy">Caso</a>
+    </td>
+  </tr>
+</table>
+
+<br />
+
+<img src="assets/h-clientes.svg" width="100%" alt="Trabajo para clientes" />
+
+El código de estos proyectos es privado. Cada caso en el portafolio explica el alcance y lo que se entregó.
+
+<p align="center">
+  <a href="https://www.gabriel-avila.com/proyectos/de-la-rocha"><img src="assets/client-de-la-rocha.svg" width="100%" alt="De La Rocha + Vera Home: portal mayorista B2B" /></a>
+  <br />
+  <a href="https://delarochafurniture.com/de-la-rocha">Sitio</a> · <a href="https://www.gabriel-avila.com/proyectos/de-la-rocha">Caso</a>
+</p>
+
+<p align="center">
+  <a href="https://www.gabriel-avila.com/proyectos/starscent"><img src="assets/client-starscent.svg" width="100%" alt="Star Scent MX: catálogo en línea de perfumes" /></a>
+  <br />
+  <a href="https://www.starscent.com.mx">Sitio</a> · <a href="https://www.gabriel-avila.com/proyectos/starscent">Caso</a>
+</p>
+
+<p align="center">
+  <a href="https://www.gabriel-avila.com/proyectos/cotizador-expo"><img src="assets/client-cotizador.svg" width="100%" alt="Cotizador para Expo: app de tableta para Quarto Galería" /></a>
+  <br />
+  <a href="https://www.gabriel-avila.com/proyectos/cotizador-expo">Caso</a>
+</p>
+
 <br />
 
 <img src="assets/h-stack.svg" width="100%" alt="Stack" />
@@ -121,20 +181,6 @@
 
 <br />
 
-<img src="assets/h-proyectos.svg" width="100%" alt="Proyectos open source" />
-
-<p align="center">
-  <a href="https://github.com/GabrielAv0301/DBPredictor"><img src="assets/card-queryguard.svg" width="49%" alt="QueryGuard: extensión de VS Code que muestra cuántas filas afectará un DELETE o UPDATE antes de ejecutarlo" /></a>
-  <a href="https://github.com/GabrielAv0301/CLI-Architect-Extractor"><img src="assets/card-architect.svg" width="49%" alt="Architect-Extractor: CLI que documenta reglas de negocio con búsqueda semántica local e IA" /></a>
-</p>
-
-<p align="center">
-  <a href="https://marketplace.visualstudio.com/items?itemName=queryguard.db-predictor"><img src="https://img.shields.io/badge/VS_Code_Marketplace-QueryGuard-2563EB?style=flat-square" alt="QueryGuard en el VS Code Marketplace" /></a>
-  <a href="https://www.npmjs.com/package/cli-architect-extractor"><img src="https://img.shields.io/badge/npm-cli--architect--extractor-CB3837?style=flat-square&logo=npm&logoColor=white" alt="Architect-Extractor en npm" /></a>
-</p>
-
-<br />
-
 <img src="assets/h-actividad.svg" width="100%" alt="Actividad en GitHub" />
 
 <p align="center">
@@ -157,6 +203,22 @@
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=novaigabriel&cover_image=true&theme=novatorem&show_offline=false&background_color=0d1117&interchange=false&profanity=false&hide_remaster=false&bar_color_cover=false&bar_color=a855f7" alt="Escuchando en Spotify" />
   </a>
 </p>
+
+<br />
+
+<img src="assets/h-contacto.svg" width="100%" alt="Contacto" />
+
+<p align="center">
+  <a href="https://www.gabriel-avila.com/contacto"><img src="assets/contacto.svg" width="100%" alt="¿Tienes un proyecto en mente? Escríbeme en gabriel-avila.com/contacto" /></a>
+</p>
+
+<p align="center">
+  <a href="https://www.gabriel-avila.com/contacto">gabriel-avila.com/contacto</a> · <a href="https://www.linkedin.com/in/gabriel-silva-avila-53b60b270/">LinkedIn</a> · <a href="https://www.instagram.com/gabriielavv_">Instagram</a> · <a href="https://www.tiktok.com/@pocoyossj_">TikTok</a>
+</p>
+
+---
+
+**English:** Full Stack developer based in Culiacán, Mexico (UTC−7). I build web and mobile apps, internal business systems, developer tools and AI integrations with TypeScript, React and PostgreSQL. Portfolio: [gabriel-avila.com](https://www.gabriel-avila.com/)
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a0b2e,50:8400c2,100:2563eb&height=110&section=footer" width="100%" alt="" />

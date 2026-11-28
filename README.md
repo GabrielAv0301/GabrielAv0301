@@ -43,25 +43,6 @@ Desarrollador Full Stack en Culiacán, Sinaloa (México). Desarrollo aplicacione
       <a href="https://www.npmjs.com/package/cli-architect-extractor">npm</a> · <a href="https://github.com/GabrielAv0301/CLI-Architect-Extractor">Repositorio</a> · <a href="https://www.gabriel-avila.com/proyectos/architect-extractor">Caso</a>
     </td>
   </tr>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://www.gabriel-avila.com/proyectos/culiacan-seguro"><img src="assets/card-culiacan-seguro.svg" width="100%" alt="Culiacán Seguro: app de seguridad comunitaria con mapa en tiempo real" /></a>
-      <br />
-      <a href="https://safeapp-cln.pages.dev">Demo</a> · <a href="https://www.gabriel-avila.com/proyectos/culiacan-seguro">Caso</a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://www.gabriel-avila.com/proyectos/confirma"><img src="assets/card-confirma.svg" width="100%" alt="Confirma: invitaciones y confirmaciones por WhatsApp" /></a>
-      <br />
-      <a href="https://www.gabriel-avila.com/proyectos/confirma">Caso</a>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center">
-      <a href="https://www.gabriel-avila.com/proyectos/orpy"><img src="assets/card-orpy.svg" width="50%" alt="ORPY: ERP para agencias con proyectos por fases, clientes y cobros" /></a>
-      <br />
-      <a href="https://www.gabriel-avila.com/proyectos/orpy">Caso</a>
-    </td>
-  </tr>
 </table>
 
 <br />

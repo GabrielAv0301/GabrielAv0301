@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://www.gabriel-avila.com/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=A855F7&center=true&vCenter=true&width=600&lines=BaaS+%E2%80%94+Supabase+%26+Firebase;Integraci%C3%B3n+de+APIs;Automatizaci%C3%B3n+de+procesos+de+negocio;AI+Trainer" alt="BaaS, Integración de APIs, Automatización, AI Trainer" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=A855F7&center=true&vCenter=true&width=600&lines=Full+Stack+Developer+%C2%B7+TypeScript;React+%C2%B7+Next.js+%C2%B7+Supabase+%C2%B7+PostgreSQL;Pruebas+con+Vitest%2C+Playwright+y+pgTAP;Herramientas+open+source+para+developers" alt="Full Stack Developer · TypeScript · React · Next.js · Supabase · PostgreSQL" />
   </a>
 </p>
 
@@ -19,42 +19,113 @@
 
 ## 👋 Sobre mí
 
-<a href="https://quartogaleria.com.mx/"><img align="right" src="assets/logoqg.png" alt="Quarto Galería" width="220" /></a>
+Desarrollador Full Stack en Culiacán, México. Construyo aplicaciones web y móviles de punta a punta con **TypeScript**, **React** y **PostgreSQL**, con énfasis en la seguridad de los datos y en las pruebas automatizadas.
 
-Desarrollador Full Stack orientado a la **arquitectura de ecosistemas escalables** y la **automatización de procesos de negocio**.
-
-- Actualmente Full Stack Developer en **[Quarto Galería](https://quartogaleria.com.mx/)**
-- Backends con **Supabase** y **Firebase**, bases de datos en **PostgreSQL**
-- Integración de APIs y servicios de terceros
-- AI Trainer
-- Culiacán, Sinaloa, México
+- 💼 Full Stack Developer en [Quarto Galería](https://quartogaleria.com.mx/)
+- 🗄️ PostgreSQL con Supabase: políticas RLS, funciones SQL, Realtime y Edge Functions
+- 🧪 Pruebas unitarias, end-to-end y de base de datos antes de cada entrega
+- 🤖 Integración de LLMs (Gemini, Ollama) y evaluación de código generado por IA
+- 🎓 Ingeniería en Sistemas Computacionales — TecNM campus Culiacán
 
 <br />
 
-## 🛠️ Stack y Capacidades
+## 🛠️ Stack
 
 <table align="center">
   <tr>
-    <td align="center" width="140"><b>Frontend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=react,nextjs,vue,astro,js,ts,tailwind,html,css&theme=dark" alt="React, Next.js, Vue, Astro, JavaScript, TypeScript, Tailwind CSS, HTML, CSS" /></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Backend &amp; Cloud</b></td>
-    <td><img src="https://skillicons.dev/icons?i=nodejs,py,postgres,supabase,firebase&theme=dark" alt="Node.js, Python, PostgreSQL, Supabase, Firebase" /></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Herramientas</b></td>
-    <td><img src="https://skillicons.dev/icons?i=git,github,docker,electron,vite&theme=dark" alt="Git, GitHub, Docker, Electron, Vite" /></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Además</b></td>
+    <td align="center" width="150"><b>Lenguajes</b></td>
     <td>
+      <img src="https://skillicons.dev/icons?i=ts,js,py,java&theme=dark" alt="TypeScript, JavaScript, Python, Java" />
+      <br />
+      <img src="https://img.shields.io/badge/SQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>Frontend</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=react,nextjs,astro,vite,tailwind,html,css&theme=dark" alt="React, Next.js, Astro, Vite, Tailwind CSS, HTML, CSS" />
+      <br />
+      <img src="https://img.shields.io/badge/TanStack-FF4154?style=flat-square&logo=reactquery&logoColor=white" alt="TanStack" />
+      <img src="https://img.shields.io/badge/shadcn%2Fui-000000?style=flat-square&logo=shadcnui&logoColor=white" alt="shadcn/ui" />
+      <img src="https://img.shields.io/badge/Zod-408AFF?style=flat-square&logo=zod&logoColor=white" alt="Zod" />
+      <img src="https://img.shields.io/badge/React_Hook_Form-EC5990?style=flat-square&logo=reacthookform&logoColor=white" alt="React Hook Form" />
       <img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white" alt="Framer Motion" />
-      <img src="https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
-      <img src="https://img.shields.io/badge/QA_Testing-10B981?style=flat-square&logo=testinglibrary&logoColor=white" alt="QA Testing" />
+      <img src="https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white" alt="Leaflet" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>Backend</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,prisma&theme=dark" alt="Node.js, Express, FastAPI, Prisma" />
+      <br />
+      <img src="https://img.shields.io/badge/Hono-E36002?style=flat-square&logo=hono&logoColor=white" alt="Hono" />
+      <img src="https://img.shields.io/badge/REST_APIs-6B7280?style=flat-square" alt="REST APIs" />
+      <img src="https://img.shields.io/badge/Webhooks-6B7280?style=flat-square" alt="Webhooks" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>Bases de datos</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=postgres,supabase,firebase,sqlite&theme=dark" alt="PostgreSQL, Supabase, Firebase, SQLite" />
+      <br />
+      <img src="https://img.shields.io/badge/RLS-3ECF8E?style=flat-square&logo=supabase&logoColor=white" alt="Row Level Security" />
+      <img src="https://img.shields.io/badge/Realtime-3ECF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase Realtime" />
+      <img src="https://img.shields.io/badge/Edge_Functions-3ECF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase Edge Functions" />
+      <img src="https://img.shields.io/badge/PostGIS-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostGIS" />
+      <img src="https://img.shields.io/badge/pg__cron-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="pg_cron" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>Móvil y escritorio</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=electron&theme=dark" alt="Electron" />
+      <br />
+      <img src="https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white" alt="PWA" />
+      <img src="https://img.shields.io/badge/Capacitor-119EFF?style=flat-square&logo=capacitor&logoColor=white" alt="Capacitor" />
+      <img src="https://img.shields.io/badge/Expo-1C2024?style=flat-square&logo=expo&logoColor=white" alt="Expo" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>Pruebas</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=vitest,jest&theme=dark" alt="Vitest, Jest" />
+      <br />
+      <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square" alt="Playwright" />
+      <img src="https://img.shields.io/badge/Testing_Library-E33332?style=flat-square&logo=testinglibrary&logoColor=white" alt="Testing Library" />
+      <img src="https://img.shields.io/badge/pgTAP-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="pgTAP" />
+      <img src="https://img.shields.io/badge/E2E_Testing-10B981?style=flat-square" alt="E2E Testing" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>DevOps y herramientas</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=docker,githubactions,vercel,cloudflare,git,github,vscode&theme=dark" alt="Docker, GitHub Actions, Vercel, Cloudflare, Git, GitHub, VS Code" />
+      <br />
+      <img src="https://img.shields.io/badge/npm-CB3837?style=flat-square&logo=npm&logoColor=white" alt="npm" />
+      <img src="https://img.shields.io/badge/Open_VSX-8B1FD6?style=flat-square&logo=openvsx&logoColor=white" alt="Open VSX" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>IA e integraciones</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini" />
+      <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama" />
+      <img src="https://img.shields.io/badge/LanceDB-6B7280?style=flat-square" alt="LanceDB" />
+      <img src="https://img.shields.io/badge/Prompt_Engineering-A855F7?style=flat-square" alt="Prompt Engineering" />
+      <img src="https://img.shields.io/badge/WhatsApp_Cloud_API-25D366?style=flat-square&logo=whatsapp&logoColor=white" alt="WhatsApp Cloud API" />
+      <img src="https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white" alt="Stripe" />
     </td>
   </tr>
 </table>
+
+<br />
+
+## 🚀 Proyectos open source
+
+| Proyecto | Qué hace | Tecnologías |
+| --- | --- | --- |
+| **[QueryGuard](https://github.com/GabrielAv0301/DBPredictor)** · [Marketplace](https://marketplace.visualstudio.com/items?itemName=queryguard.db-predictor) | Extensión de VS Code que muestra cuántas filas afectará un `DELETE` o `UPDATE` antes de ejecutarlo, incluidas las eliminaciones en cascada. | TypeScript · PostgreSQL · 119 pruebas en CI |
+| **[Architect-Extractor](https://github.com/GabrielAv0301/CLI-Architect-Extractor)** · [npm](https://www.npmjs.com/package/cli-architect-extractor) | CLI que documenta las reglas de negocio de un repositorio TypeScript con búsqueda semántica local e IA. | TypeScript · LanceDB · Gemini / Ollama · 176 pruebas |
 
 <br />
 
@@ -68,13 +139,6 @@ Desarrollador Full Stack orientado a la **arquitectura de ecosistemas escalables
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=GabrielAv0301&layout=compact&langs_count=6&locale=es&hide_border=true&bg_color=0D1117&title_color=A855F7&text_color=C9D1D9" />
     <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GabrielAv0301&layout=compact&langs_count=6&locale=es&hide_border=true&bg_color=FFFFFF&title_color=8400C2&text_color=24292F" alt="Lenguajes más usados" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=GabrielAv0301&custom_title=Contribuciones&hide_border=true&area=true&bg_color=0D1117&color=C9D1D9&title_color=A855F7&line=A855F7&point=FFFFFF&area_color=8400C2" />
-    <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=GabrielAv0301&custom_title=Contribuciones&hide_border=true&area=true&bg_color=FFFFFF&color=24292F&title_color=8400C2&line=8400C2&point=24292F&area_color=A855F7" alt="Gráfica de contribuciones" />
   </picture>
 </p>
 

@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a0b2e,50:8400c2,100:2563eb&height=210&section=header&text=Gabriel%20Silva%20Avila&fontSize=50&fontColor=ffffff&fontAlignY=36&desc=Full%20Stack%20Developer&descSize=18&descAlignY=56&animation=fadeIn" width="100%" alt="Gabriel Silva Avila — Full Stack Developer" />
+  <a href="https://www.gabriel-avila.com/"><img src="assets/banner.svg" width="100%" alt="Gabriel Silva Avila — Full Stack Developer" /></a>
 </p>
 
 <p align="center">
@@ -17,19 +17,20 @@
 
 <br />
 
-## 👋 Sobre mí
+<img src="assets/h-sobre-mi.svg" width="100%" alt="Sobre mí" />
 
-Desarrollador Full Stack en Culiacán, México. Construyo aplicaciones web y móviles de punta a punta con **TypeScript**, **React** y **PostgreSQL**, con énfasis en la seguridad de los datos y en las pruebas automatizadas.
+<img align="right" src="assets/logo.svg" width="190" alt="Logo de Gabriel Silva Avila" />
 
-- 💼 Full Stack Developer en [Quarto Galería](https://quartogaleria.com.mx/)
-- 🗄️ PostgreSQL con Supabase: políticas RLS, funciones SQL, Realtime y Edge Functions
-- 🧪 Pruebas unitarias, end-to-end y de base de datos antes de cada entrega
-- 🤖 Integración de LLMs (Gemini, Ollama) y evaluación de código generado por IA
-- 🎓 Ingeniería en Sistemas Computacionales — TecNM campus Culiacán
+- Full Stack Developer en [Quarto Galería](https://quartogaleria.com.mx/)
+- PostgreSQL con Supabase: políticas RLS, funciones SQL, Realtime y Edge Functions
+- Pruebas unitarias, end-to-end y de base de datos antes de cada entrega
+- Integración de LLMs (Gemini, Ollama) y evaluación de código generado por IA
+- Ingeniería en Sistemas Computacionales — TecNM campus Culiacán
 
+<br clear="right" />
 <br />
 
-## 🛠️ Stack
+<img src="assets/h-stack.svg" width="100%" alt="Stack" />
 
 <table align="center">
   <tr>
@@ -120,16 +121,21 @@ Desarrollador Full Stack en Culiacán, México. Construyo aplicaciones web y mó
 
 <br />
 
-## 🚀 Proyectos open source
+<img src="assets/h-proyectos.svg" width="100%" alt="Proyectos open source" />
 
-| Proyecto | Qué hace | Tecnologías |
-| --- | --- | --- |
-| **[QueryGuard](https://github.com/GabrielAv0301/DBPredictor)** · [Marketplace](https://marketplace.visualstudio.com/items?itemName=queryguard.db-predictor) | Extensión de VS Code que muestra cuántas filas afectará un `DELETE` o `UPDATE` antes de ejecutarlo, incluidas las eliminaciones en cascada. | TypeScript · PostgreSQL · 119 pruebas en CI |
-| **[Architect-Extractor](https://github.com/GabrielAv0301/CLI-Architect-Extractor)** · [npm](https://www.npmjs.com/package/cli-architect-extractor) | CLI que documenta las reglas de negocio de un repositorio TypeScript con búsqueda semántica local e IA. | TypeScript · LanceDB · Gemini / Ollama · 176 pruebas |
+<p align="center">
+  <a href="https://github.com/GabrielAv0301/DBPredictor"><img src="assets/card-queryguard.svg" width="49%" alt="QueryGuard: extensión de VS Code que muestra cuántas filas afectará un DELETE o UPDATE antes de ejecutarlo" /></a>
+  <a href="https://github.com/GabrielAv0301/CLI-Architect-Extractor"><img src="assets/card-architect.svg" width="49%" alt="Architect-Extractor: CLI que documenta reglas de negocio con búsqueda semántica local e IA" /></a>
+</p>
+
+<p align="center">
+  <a href="https://marketplace.visualstudio.com/items?itemName=queryguard.db-predictor"><img src="https://img.shields.io/badge/VS_Code_Marketplace-QueryGuard-2563EB?style=flat-square" alt="QueryGuard en el VS Code Marketplace" /></a>
+  <a href="https://www.npmjs.com/package/cli-architect-extractor"><img src="https://img.shields.io/badge/npm-cli--architect--extractor-CB3837?style=flat-square&logo=npm&logoColor=white" alt="Architect-Extractor en npm" /></a>
+</p>
 
 <br />
 
-## 📊 Actividad en GitHub
+<img src="assets/h-actividad.svg" width="100%" alt="Actividad en GitHub" />
 
 <p align="center">
   <picture>
@@ -144,7 +150,7 @@ Desarrollador Full Stack en Culiacán, México. Construyo aplicaciones web y mó
 
 <br />
 
-## 🎧 Escuchando en Spotify
+<img src="assets/h-spotify.svg" width="100%" alt="Escuchando ahora en Spotify" />
 
 <p align="center">
   <a href="https://github.com/kittinan/spotify-github-profile">
